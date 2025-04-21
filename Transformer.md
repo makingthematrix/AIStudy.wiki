@@ -4,6 +4,6 @@
 * [Word embedding](https://en.wikipedia.org/wiki/Word_embedding)
 * [Recurrent neural network](https://en.wikipedia.org/wiki/Recurrent_neural_network)
 * [Long short-term memory](https://en.wikipedia.org/wiki/Long_short-term_memory)
-* [Attention mechanism](https://en.wikipedia.org/wiki/Attention_(machine_learning)
+* [Attention mechanism](https://en.wikipedia.org/wiki/Attention_(machine_learning))
 * [Embeddings from language model (ELMo)](https://en.wikipedia.org/wiki/ELMo)
 * [Bidirectional encoder representations from transformers (BERT)](https://en.wikipedia.org/wiki/BERT_(language_model))
