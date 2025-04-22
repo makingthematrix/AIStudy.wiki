@@ -8,3 +8,4 @@
 * [Reinforcement learning](https://en.wikipedia.org/wiki/Reinforcement_learning)
 * [Markov decision process](https://en.wikipedia.org/wiki/Markov_decision_process)
 * [Proximal policy optimization](https://en.wikipedia.org/wiki/Proximal_policy_optimization)
+* [Transduction](https://en.wikipedia.org/wiki/Transduction_(machine_learning))
